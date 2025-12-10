@@ -1,0 +1,4 @@
+Ravi, 32, Fever
+EMERGENCY, Lakshmi, 70, Chest Pain
+Suresh, 28, Headache
+raj, 22, fever
